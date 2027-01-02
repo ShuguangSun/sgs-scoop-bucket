@@ -8,6 +8,7 @@
             "hash": "643116809456a2feb7e85191b0f0e7f93804c60462043a7707e64ac777cf1d74"
         }
     },
+  "extract_dir": "neomacs-0.0.24-x86_64-pc-windows-msvc",
     "bin": [
         "runneomacs.exe",
         "neomacs.exe",
