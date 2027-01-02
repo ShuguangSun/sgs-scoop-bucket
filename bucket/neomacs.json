@@ -29,7 +29,8 @@
         "architecture": {
             "64bit": {
                 "url": "https://github.com/eval-exec/neomacs/releases/download/v$version/neomacs-$version-x86_64-pc-windows-msvc.zip"
-            }
+            },
+          "extract_dir": "neomacs-$version-x86_64-pc-windows-msvc"
         }
     }
 }
